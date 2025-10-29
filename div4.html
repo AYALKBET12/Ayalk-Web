@@ -1,0 +1,72 @@
+<html lang="en">
+<head>
+    <title>Div2</title>
+    <style>
+        
+        .AllT{
+            background-image: url("ranger-4df6c1b6.png");
+            height: 100vh;
+            padding-left: 100px;
+            padding-top: 100px;
+        }
+
+        .Le{
+            background-color: green;
+            width: 25%;
+            height: 50%;
+        }
+
+        .Ce{
+            background-color: yellow;
+            width: 50%; 
+            height: 50%;
+
+        }
+
+        .Ri{
+             background-color: red;
+            width: 25%;
+            height: 50%;
+        }
+            .AllT::after {
+            content: "";
+            display: table;
+            clear: AllT;
+        
+        }
+        .Le , .Ce , .Ri{
+              float: left;
+
+        }
+        .toop{
+            padding-left: 100px;
+            padding-top: 50px;
+            width: 100%;
+            background-color: blue;
+            height: 100vh;
+            padding-top: 0px;
+
+
+        }
+        .Root{
+            padding-left: 100px;
+            padding-bottom: 0px;
+            /* padding-top: 50px; */
+            width: 100%;
+            background-color: chocolate;
+            height: 10vh;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="toop"></div>
+    <div class="AllT">
+        <div class="Le"></div>
+        <div class="Ce"></div>
+        <div class="Ri"></div>
+    </div>
+    <div class=">Root"></div>
+    <div></div>
+</body>
+</html>

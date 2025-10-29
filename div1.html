@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Div1</title>
+  <style>
+   
+    
+
+  .Both{
+   background-image: url("gettyimages-1433485090-640x640.jpg");
+    font-size: 100px;
+    text-align: center;
+    padding-left: 100px;
+    padding-top: 100px;
+    height: 80vh;
+     
+
+  }
+  .Left , .Right{
+    float: left;
+  }
+
+     .Left {
+      background-color: brown;
+     width: 40%;
+      height: 60%;
+    }
+
+    .Right {
+      background-color: blue;
+     width: 40%;
+      height: 60%; 
+    } 
+
+    .Both::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+  </style>
+</head>
+<body>
+   <div class="Both">
+            <div class="Left"> Left</div>
+
+            <div class="Right"> Right</div>
+      </div>
+</body>
+</html>
+

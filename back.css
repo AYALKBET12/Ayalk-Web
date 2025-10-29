@@ -1,0 +1,31 @@
+
+        body {
+            background-image: url("pexels-photo-531880.jpeg");
+        }
+        .intro {
+            background-color: blue;
+            color: yellow;
+            border: 2px solid black;
+            padding-left: 2px;
+            padding-bottom: 5px;
+            padding-right: 5px;
+            padding-top: 3px;
+             margin-top: 100px;
+            margin-bottom: 50px;
+            margin-left: 60px;
+            margin-right: 50px;
+            width: 1000px;
+            height: 300px;
+            outline:5px solid goldenrod;
+            
+        }
+         div{
+            background-color: coral;
+            width: 200px;
+            height: 65px;
+            border: 1px solid;
+            overflow: visible;
+        }
+
+
+    

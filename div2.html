@@ -1,0 +1,53 @@
+<html lang="en">
+<head>
+    <title>Div2</title>
+    <style>
+        
+        .AllT{
+            background-image: url("pngtree-futuristic-shape-abstract-background-chemistry-technology-concept-for-website-image_438818.jpg");
+            height: 100vh;
+            text-align: center;
+            font-size: 100px;
+            padding-left: 100px;
+            padding-top: 100px;
+        }
+
+        .Le{
+            background-color: green;
+            width: 30%;
+            height: 60%;
+        }
+
+        .Ce{
+            background-color: yellow;
+            width: 30%; 
+            height: 60%;
+
+        }
+
+        .Ri{
+             background-color: red;
+            width: 30%;
+            height: 60%;
+        }
+            .AllT::after {
+            content: "";
+            display: table;
+            clear: AllT;
+        
+        }
+        .Le , .Ce , .Ri{
+              float: left;
+
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="AllT">
+        <div class="Le">Left</div>
+        <div class="Ce">Center</div>
+        <div class="Ri">Right</div>
+    </div>
+</body>
+</html>
